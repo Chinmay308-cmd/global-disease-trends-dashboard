@@ -131,6 +131,14 @@ Then open:
 
 The application serves a desktop-first skeleton with placeholder filters and chart regions. Interactive filters, charts, and data downloads will be added in later tickets.
 
+## Data Pipeline
+
+To download a fresh dated snapshot from WHO (saved to `data/raw/<date>/` with a SHA-256 `download_manifest.txt`) and rebuild the cleaned Parquet files in `data/processed/`, run:
+
+```bash
+python scripts/run_pipeline.py
+
+
 ## Running Automated Tests
 
 Run all project tests:
